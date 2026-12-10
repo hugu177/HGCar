@@ -1,0 +1,31 @@
+body {
+    background-image: url(../img/logo.png);
+    background-color: black;
+    color: white;
+    
+    h1 {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 90px;
+      text-align: center;
+      background-color: black;
+    }
+    .etiqueta{
+        background-color: white;
+    }
+        
+  .abaix {
+    position: fixed;
+    bottom: 0;
+    background-color: white;
+  }
+  .abaixdreta{
+    position: fixed;
+    bottom: 0px; right: 10px;
+    background-color: white;
+  }
+  .center{
+    position: fixed;
+    bottom: 0px; right: 50%;
+    background-color: white;
+  }
+}
