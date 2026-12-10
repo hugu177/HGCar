@@ -2,30 +2,29 @@ body {
     background-image: url(../img/logo.png);
     background-color: black;
     color: white;
-    
     h1 {
       font-family: Arial, Helvetica, sans-serif;
       font-size: 90px;
       text-align: center;
       background-color: black;
     }
-    .etiqueta{
+    .etiqueta a {
         background-color: white;
+        color: white;
+      text-decoration: none;
     }
         
-  .abaix {
-    position: fixed;
-    bottom: 0;
-    background-color: white;
-  }
-  .abaixdreta{
-    position: fixed;
-    bottom: 0px; right: 10px;
-    background-color: white;
-  }
-  .center{
-    position: fixed;
-    bottom: 0px; right: 50%;
-    background-color: white;
-  }
+  .enllaç {
+        background-color: black;
+        padding: 20px;
+        text-align: center;
+        position: fixed;
+        bottom: 0; left: 0; right: 0;
+    }
+
+    .enllaç a {
+        color: white;
+        padding: 10px;
+        text-decoration: none;
+    }
 }

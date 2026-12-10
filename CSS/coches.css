@@ -2,8 +2,10 @@ body{
     p {font-size: 20px;
       font-style: italic;
     }
-    .etiqueta{
-        background-color: white;
+    .etiqueta a {
+        border: 1px solid white;
+        color: white;
+        text-decoration: none;
     }
     h1 {font-size: 90px;
       font-style: italic;
@@ -18,4 +20,26 @@ body{
         background-color: white;
         color: black;
     }
+    .enllaç {
+        background-color: black;
+        padding: 20px;
+        text-align: center;
+        position: fixed;
+        bottom: 0; left: 0; right: 0;
+    }
+
+    .enllaç a {
+         color: black;
+        padding: 10px;
+        text-decoration: none;
+    }
+    nav {
+        display: flex;
+        width: 100px;
+        height: 30px;
+        border-radius: 5px;
+        border: 1px solid white;
+        background-color: white;
+        align-items: center;
+        justify-content: center;}
 }
